@@ -77,7 +77,7 @@ void i2c_burst_read(u32 slave_addr, u32 memory_addr)
 
                 uart0_tx_string("\r\n ERROR : SA + W failed , I2STAT != 0x18 \r\n");
 
-                goto exit; //need to change to goto exit or somthing
+                goto exit; 
 
         }
 
